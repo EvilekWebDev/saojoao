@@ -1,21 +1,6 @@
 import type { Metadata, Viewport } from 'next';
-import { Pacifico, Inter } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
-
-// Fontes Google via next/font (otimização automática, sem CLS)
-const pacifico = Pacifico({
-  subsets: ['latin'],
-  weight: '400',
-  variable: '--font-pacifico',
-  display: 'swap',
-});
-
-const inter = Inter({
-  subsets: ['latin'],
-  variable: '--font-inter',
-  display: 'swap',
-});
 
 // URL base do site (pra Open Graph)
 const SITE_URL =
@@ -115,7 +100,7 @@ export default function RootLayout({
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
   return (
-    <html lang="pt-BR" className={`${pacifico.variable} ${inter.variable}`}>
+    <html lang="pt-BR">
       <head>
         {/* Preconnect pra origens externas que possam ser usadas */}
         <link rel="preconnect" href="https://www.googletagmanager.com" />

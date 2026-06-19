@@ -1,6 +1,15 @@
+@import "@fontsource/inter";
+@import "@fontsource/pacifico/400.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* ===== Fontes (via Fontsource) ===== */
+:root {
+  --font-inter: "Inter", sans-serif;
+  --font-pacifico: "Pacifico", cursive;
+}
 
 /* ===== Reset + base ===== */
 html {

@@ -73,7 +73,6 @@ export function HowItWorks() {
               poster="/images/criativo-fallback.jpg"
               playsInline
               preload="metadata"
-              loading="lazy"
               className="h-full w-full object-cover"
               onPlay={() => setIsPlaying(true)}
               onPause={() => setIsPlaying(false)}
